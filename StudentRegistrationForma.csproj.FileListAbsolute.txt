@@ -1,0 +1,11 @@
+C:\Users\Aya Taleb\source\repos\StudentRegistrationForma\StudentRegistrationForma\obj\Debug\StudentRegistrationForma.csproj.SuggestedBindingRedirects.cache
+C:\Users\Aya Taleb\source\repos\StudentRegistrationForma\StudentRegistrationForma\obj\Debug\StudentRegistrationForma.frmRegistration.resources
+C:\Users\Aya Taleb\source\repos\StudentRegistrationForma\StudentRegistrationForma\obj\Debug\StudentRegistrationForma.Properties.Resources.resources
+C:\Users\Aya Taleb\source\repos\StudentRegistrationForma\StudentRegistrationForma\obj\Debug\StudentRegistrationForma.csproj.GenerateResource.cache
+C:\Users\Aya Taleb\source\repos\StudentRegistrationForma\StudentRegistrationForma\obj\Debug\StudentRegistrationForma.csproj.CoreCompileInputs.cache
+C:\Users\Aya Taleb\source\repos\StudentRegistrationForma\StudentRegistrationForma\bin\Debug\StudentRegistrationForma.exe.config
+C:\Users\Aya Taleb\source\repos\StudentRegistrationForma\StudentRegistrationForma\bin\Debug\StudentRegistrationForma.exe
+C:\Users\Aya Taleb\source\repos\StudentRegistrationForma\StudentRegistrationForma\bin\Debug\StudentRegistrationForma.pdb
+C:\Users\Aya Taleb\source\repos\StudentRegistrationForma\StudentRegistrationForma\obj\Debug\StudentRegistrationForma.exe
+C:\Users\Aya Taleb\source\repos\StudentRegistrationForma\StudentRegistrationForma\obj\Debug\StudentRegistrationForma.pdb
+C:\Users\Aya Taleb\source\repos\StudentRegistrationForma\StudentRegistrationForma\obj\Debug\StudentRegistrationForma.csproj.AssemblyReference.cache
